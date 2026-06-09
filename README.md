@@ -4,7 +4,6 @@ A cinematic desktop weather app built with **Python** and **CustomTkinter**. Sea
 
 ![Weather Checker Screenshot](screenshot.png)
 
-> _Add a screenshot named `screenshot.png` to the repo so it shows up here._
 
 ## ✨ Features
 
