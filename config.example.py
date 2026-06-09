@@ -1,0 +1,1 @@
+API_KEY = "your_openweathermap_key_here"
